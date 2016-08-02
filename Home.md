@@ -52,8 +52,6 @@ Users will add, edit, view, and delete notes.
 * Other Classes
   * Project will use realm helper class.
 
-#### Data models
-* Project will not be using data models.
 
 [Back to top ^](#)
 
