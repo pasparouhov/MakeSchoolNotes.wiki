@@ -35,8 +35,8 @@ Users will add, edit, view, and delete notes.
 ### Technical
 
 #### Screens
-*List of all notes.
-*View individual notes.
+* List of all notes.
+* View individual notes.
 
 #### External services
 * No APIs used.
