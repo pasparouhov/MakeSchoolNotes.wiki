@@ -63,12 +63,16 @@ The overall milestones of first usable build, core features, and polish are just
 
 #### Hour 1
 * Understand what the final product will look like. Begin table view.
+
 #### Hour 2
 * Complete table view.
+
 #### Hour 3
 * Finish the display message view. Finish segues.
+
 #### Hour 4
 * Finish bar buttons, data models, and adding notes.
+
 #### Hour 5
 * Finish displaying, deleting, and storing variables through realm.
 
