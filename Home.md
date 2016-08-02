@@ -36,6 +36,7 @@ Users will add, edit, view, and delete notes.
 
 #### Screens
 *List of all notes.
+
 *View individual notes.
 
 #### External services
